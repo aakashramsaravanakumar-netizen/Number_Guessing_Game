@@ -1,0 +1,50 @@
+*{
+    margin: 0px;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(rgb(138, 202, 223), rgb(211, 94, 111));
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    background-color: white;
+    padding: 30px;
+    width: 400px;
+    border: 2px solid rgb(211, 94, 111);
+    border-radius: 20px;
+    box-shadow: black;
+}
+h1{
+    font-family: 'Lucida Sa1ns', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    color: rgb(211, 94, 111) ;
+}
+#input{
+    padding: 5px;
+    margin: 10px;
+    margin-left: 25%;
+    width: 50%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#input:hover{
+    background-color:rgb(138, 202, 223) ;
+}
+button{
+    background-color: rgb(211, 94, 111);
+    color: rgb(0, 0, 0);
+    padding: 5px;
+   margin-left: 43%;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   cursor: pointer;
+}
+button:hover{
+    background-color:rgb(138, 202, 223) ;
+}
+#result{
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
